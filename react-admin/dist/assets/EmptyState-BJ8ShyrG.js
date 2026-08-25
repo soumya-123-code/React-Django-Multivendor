@@ -1,0 +1,1 @@
+import{j as e}from"./index-NVRUU8o3.js";function o({title:s="No data",text:t="There are no records to show yet.",action:a,icon:r="fa-box-open"}){return e.jsxs("div",{className:"nest-empty",children:[e.jsx("div",{className:"nest-empty-icon",children:e.jsx("i",{className:`fas ${r}`})}),e.jsx("h3",{children:s}),e.jsx("p",{children:t}),a]})}export{o as E};

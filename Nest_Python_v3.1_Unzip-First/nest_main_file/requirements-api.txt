@@ -1,0 +1,4 @@
+# REST extras are included in requirements.txt
+djangorestframework==3.18.0
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0

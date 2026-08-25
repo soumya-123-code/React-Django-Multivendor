@@ -1,0 +1,1 @@
+import{j as n}from"./index-NVRUU8o3.js";import{s as o,b as m}from"./helpers-BbmpbRvh.js";function g({value:s,key:t,tone:e,children:a}){if(a!=null)return n.jsx("span",{className:`nest-badge nest-badge-${e||"neutral"}`,children:a});const r=o(s,t);return n.jsx("span",{className:`nest-badge nest-badge-${e||m(s,t)}`,children:String(r)})}export{g as B};

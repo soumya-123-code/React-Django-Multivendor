@@ -1,0 +1,61 @@
+html, body, #root { height: 100%; }
+body {
+  font-family: 'Quicksand', 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--nest-text);
+  background: var(--nest-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Quicksand', sans-serif;
+  color: var(--nest-heading);
+  letter-spacing: -0.2px;
+  line-height: 1.25;
+}
+h1 { font-size: 20px; font-weight: 800; }
+h2 { font-size: 22px; font-weight: 800; }
+h3 { font-size: 17px; font-weight: 800; }
+
+a { color: var(--nest-green); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+strong, b { font-weight: 700; }
+small { font-size: 85%; }
+
+code, pre { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+label { font-size: 13px; font-weight: 700; color: var(--nest-heading); margin-bottom: 6px; display: block; }
+
+.nest-nav-label { font-size: 11px; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; opacity: 0.5; }
+.nest-crumb { font-size: 12.5px; font-weight: 600; color: var(--nest-muted); }
+.nest-card-head h3 { font-size: 16px; font-weight: 800; color: var(--nest-heading); }
+.nest-kpi-title { font-size: 13px; font-weight: 700; color: var(--nest-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+.nest-kpi-value { font-family: 'Lato', sans-serif; font-size: 26px; font-weight: 800; color: var(--nest-heading); letter-spacing: -0.4px; }
+
+.nest-table th {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--nest-muted);
+}
+.nest-table td { font-size: 13.5px; color: var(--nest-text); font-weight: 600; }
+.nest-table td:first-child,
+.nest-table th:first-child { font-weight: 700; color: var(--nest-heading); }
+
+.nest-btn {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.15px;
+}
+
+.nest-empty h3 { font-size: 18px; font-weight: 800; }
+.nest-empty p { font-size: 13.5px; color: var(--nest-muted); }
+
+.nest-modal h3 { font-size: 19px; font-weight: 800; color: var(--nest-heading); text-align: center; }
+.nest-modal p { font-size: 13.5px; color: var(--nest-muted); line-height: 1.6; text-align: center; }

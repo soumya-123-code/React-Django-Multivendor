@@ -1,0 +1,40 @@
+:root {
+  --nest-green: #3bb77e;
+  --nest-green-dark: #29a56c;
+  --nest-heading: #253d4e;
+  --nest-muted: #7e7e7e;
+  --nest-cream: #f2fce4;
+  --nest-border: #ececec;
+  --nest-gold: #fdc040;
+}
+body { color: var(--nest-heading); }
+.text-brand, a.text-brand { color: var(--nest-green) !important; }
+.btn, .button, .btn-heading, button.btn, a.btn {
+  background-color: var(--nest-green);
+  border-color: var(--nest-green);
+}
+.btn:hover, .button:hover { background-color: var(--nest-green-dark); border-color: var(--nest-green-dark); }
+.header-action-2 .header-action-icon-2 span.lable { color: var(--nest-heading); }
+.mini-cart-item { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--nest-border); }
+.mini-cart-item img { width: 48px; height: 48px; object-fit: cover; border-radius: 8px; }
+.nest-qty { display: inline-flex; align-items: center; border: 2px solid #3bb77e; border-radius: 6px; overflow: hidden; }
+.nest-qty button { width: 32px; height: 36px; border: 0; background: #fff; color: var(--nest-heading); font-size: 18px; }
+.nest-qty input { width: 44px; height: 36px; border: 0; text-align: center; }
+.cart-totals { background: #fff; border: 1px solid var(--nest-border); border-radius: 15px; padding: 24px; }
+.checkout-card { background: #fff; border: 1px solid var(--nest-border); border-radius: 15px; padding: 24px; }
+.status-badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; background: #def9ec; color: #3bb77e; }
+.status-badge.is-pending, .status-badge.is-underway { background: #fff4de; color: #f59758; }
+.status-badge.is-refund, .status-badge.is-refunded { background: #fde0e0; color: #f74b81; }
+.dashboard-menu .nav-link { display: flex; align-items: center; gap: 10px; }
+.nest-empty { text-align: center; padding: 60px 20px; color: var(--nest-muted); }
+.nest-empty .btn { margin-top: 16px; }
+.categories-dropdown-active { max-height: 420px; overflow: auto; }
+.nest-mobile-bar { display: none; }
+.form-label { font-weight: 600; color: var(--nest-heading); margin-bottom: 6px; }
+@media (max-width: 991px) {
+  .nest-mobile-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; }
+}
+@media print {
+  .header-area, .footer-area, .dashboard-menu, .btn { display: none !important; }
+  .invoice-print { display: block !important; }
+}

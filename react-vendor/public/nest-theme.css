@@ -1,0 +1,26 @@
+.vendor-auth {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+}
+.card-login { max-width: 420px; width: 100%; }
+.img-sm { width: 40px; height: 40px; object-fit: cover; border-radius: 6px; margin-right: 10px; }
+.left { display: flex; align-items: center; gap: 10px; }
+.form-label { font-weight: 600; margin-bottom: 6px; display: block; }
+.menu-aside .menu-item.active .menu-link { background-color: rgba(59, 183, 126, 0.2); }
+.btn-primary, .btn-brand { background: #3BB77E; border-color: #3BB77E; color: #fff; }
+.nest-bars { display: flex; align-items: flex-end; gap: 8px; height: 140px; }
+.nest-bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.nest-bar { width: 100%; max-width: 16px; background: #3BB77E; border-radius: 6px 6px 0 0; min-height: 4px; }
+.nest-bar-col span { font-size: 10px; color: #6c757d; margin-top: 4px; }
+.badge-soft-success { background: #def9ec; color: #3bb77e; }
+.badge-soft-warning { background: #fff4de; color: #f59758; }
+.badge-soft-danger { background: #fde0e0; color: #f74b81; }
+.vendor-header-user { font-weight: 700; color: #253d4e; }
+.w-100 { width: 100%; }
+.text-center { text-align: center; }
+.mb-3 { margin-bottom: 1rem; }
+.mb-4 { margin-bottom: 1.5rem; }
+.mt-3 { margin-top: 1rem; }
